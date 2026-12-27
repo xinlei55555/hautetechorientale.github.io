@@ -94,7 +94,7 @@ nav{
     padding-bottom: 10px;
     text-align: center;
     font-family: 'Lobster', cursive;
-    font-size: 86px;
+    font-size: clamp(52px, 8.6vw, 86px);
     color: #0e2378;
 }
 
@@ -113,7 +113,7 @@ nav{
 }
 
 .pos-background{
-    background-image: url("images/ALL_IMAGES/MY_OWN_IMAGES/POS pictures.png");
+    background-image: url("images/ALL_IMAGES/MY_OWN_IMAGES/POS-pictures.webp");
     background-size: cover;
     background-position: 40%;
     background-blend-mode: lighten; 
@@ -124,7 +124,7 @@ nav{
 .subheadline{
     padding-top: 30px;
     text-align: left;
-    font-size: 40px;
+    font-size: clamp(24px, 4vw, 40px);
     font-style: normal;
     font-weight: 800;
     font-family: 'Merriweather', serif;
@@ -154,7 +154,7 @@ nav{
 }
 .product-name{
     font-family: Arial, Helvetica, sans-serif;
-    font-size:42px;
+    font-size:clamp(25px, 4.2vw, 42px);
     font-weight:600;
     color:#000000b6;
     text-align: right ;
@@ -215,20 +215,14 @@ nav{
 
 }
 .index-product3{
-    background-image: url("images/ALL_IMAGES/Accessories/USED_MEV_HALF.png"); 
+    background-image: url("images/ALL_IMAGES/Accessories/High-Speed Thermal Receipt Printer.png");
     background-repeat: no-repeat;
-    background-position: 100%;
-    background-size: 60%;
-    /* padding-top: 200px;
-    padding-bottom: 200px; */
-    column-count: 2;
-    
+    background-position: 50%;
+    background-size: 65%;
 }
 .index-product3:hover{
-    background-image: url("images/ALL_IMAGES/Accessories/USED_MEV_HALF.png"); 
     transition-duration: 6s;
     background-size: 72%;
-    /* background-size: 20%; */
 }
 @media(max-width:767px){
     .index-product3{
@@ -239,7 +233,7 @@ nav{
 }
 .product-name1{
     font-family: Arial, Helvetica, sans-serif;
-    font-size:42px;
+    font-size:clamp(25px, 4.2vw, 42px);
     font-weight:600;
     color:#000000b6;
     text-align: right ;
@@ -255,7 +249,7 @@ nav{
   }
 }
 .index-product4{
-    background-image: url("images/ALL_IMAGES/MY_OWN_IMAGES/person scanning card.png"); 
+    background-image: url("images/ALL_IMAGES/MY_OWN_IMAGES/person-scanning-card.webp"); 
 
     background-size: cover;
     background-position: 5%;
@@ -509,7 +503,7 @@ nav{
     /* padding: 50px; */
 }
 .mev-descriptions2{
-    font-size: 35px;
+    font-size: clamp(21px, 3.5vw, 35px);
     padding-right:-50px;
     text-align: right;
     padding-top: 50px;
@@ -519,7 +513,7 @@ nav{
 }
 
 .haute-tech-orientale-word{
-    font-size: 40px;
+    font-size: clamp(24px, 4vw, 40px);
     font-family: 'Lobster', cursive;
     color: #21378d;
 }
@@ -527,7 +521,7 @@ nav{
 .important-words{
     font-family:Arial, Helvetica, sans-serif; 
     color: #21378d;
-    font-size: 35px;
+    font-size: clamp(21px, 3.5vw, 35px);
 }
 
 .printer-image{
@@ -545,7 +539,7 @@ nav{
 }
 .noms-accessoires{
     text-align: center;
-    font-size: 35px;
+    font-size: clamp(21px, 3.5vw, 35px);
 }
 .scanner-background1{
     background-image: url("images/ALL_IMAGES/Accessories/Slim\ CCD\ SCanner\ CS-1600.png");
@@ -634,7 +628,7 @@ nav{
     padding-bottom: 10px;
     text-align: left;
     font-family: 'Lobster', cursive;
-    font-size: 40px;
+    font-size: clamp(24px, 4vw, 40px);
     color: #0e2378;
 }
 
@@ -766,7 +760,7 @@ nav{
     background-image: url("images/ALL_IMAGES/MY_OWN_IMAGES/Montreal.jpg");
     background-size: cover;
     background-position: 40%;
-    font-size: 50px; 
+    font-size: clamp(30px, 5vw, 50px); 
     font-family: 'Lobster', cursive;
     background-blend-mode: lighten; 
     background-color:rgba(255, 255, 255, 0.835);
@@ -775,7 +769,7 @@ nav{
 
 .web-engineer-background{
     padding-top: 40px;
-    background-image: url("images/ALL_IMAGES/MY_OWN_IMAGES/software engineer2.jpg");
+    background-image: url("images/ALL_IMAGES/MY_OWN_IMAGES/software-engineer2.webp");
     background-size: cover;
     background-position: 40%;
     /* this will merge the background and the background color  */
@@ -794,4 +788,42 @@ nav{
   .hto-image {
     width: 300px; /* change the width of the image for tablets and smartphones */
   }
+}
+
+/* Web-MEV notice on the accessories page */
+.webmev-text{
+    font-size: 22px;
+    font-weight: 500;
+    line-height: 1.5;
+    max-width: 60em;
+    padding-top: 12px;
+}
+
+/* Readability: darker text over photo backgrounds */
+.pos-background .text-secondary,
+.appelez-nous-background .text-secondary{
+    color: #333c45 !important;
+}
+.product-name, .product-name1, .descriptions, .descriptions-light{
+    color: #1f2327;
+}
+.undertitle{
+    line-height: 1.6;
+}
+
+/* Readability on phones */
+@media (max-width: 767px){
+    .undertitle{ font-size: 15px; padding: 0 12px; }
+    .subtitle-left, .subtitle-right{ font-size: 20px; padding: 12px; }
+    .product-name, .product-name1{ padding-left: 16px; padding-right: 16px; }
+    .bubble{ max-width: 100%; }
+    .bubble_srm{ max-width: 100%; padding: 1em; }
+    .list-elements{ padding: 20px; font-size: 20px; }
+    .subheadline-logiciels{ font-size: 23px; }
+    .answer-headline{ font-size: 19px; text-align: left !important; font-weight: 400; }
+    .logiciel-main, .logiciel-restaurants, .logiciel-epicerie, .logiciel-cremerie,
+    .logiciel-spas, .logiciel-magasin, .logiciel-autre{ padding: 20px 12px; }
+    .webmev-text{ font-size: 19px; }
+    .logiciel-main .subtitle-left{ margin: 0 !important; }
+    img{ max-width: 100%; height: auto; }
 }
