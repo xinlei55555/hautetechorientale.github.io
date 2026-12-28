@@ -260,3 +260,5 @@ section[id]{ scroll-margin-top: 92px; }
 
 .shot-img.shot-name{ display: grid; place-items: center; text-align: center; background: var(--grad); }
 .shot-name span{ font: 500 clamp(20px, 2.2vw, 26px)/1.25 var(--display); color: var(--brand); }
+
+.shot.white .shot-img{ background: #fff; border: 1px solid var(--line); aspect-ratio: 3 / 2; }
