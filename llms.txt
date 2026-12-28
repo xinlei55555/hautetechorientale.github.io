@@ -1,0 +1,36 @@
+# Haute Tech Orientale
+
+> Entreprise familiale de Montréal (Québec, Canada) qui vend, installe et entretient des systèmes de point de vente (PDV/POS), des caisses enregistreuses, le logiciel de caisse EZPos certifié MEV-Web par Revenu Québec, et des accessoires de caisse. Family-owned Montreal business selling, installing and servicing point-of-sale systems, cash registers, Web-SRM certified EZPos software and POS accessories.
+
+- Adresse / Address: 5445 boul. Henri-Bourassa Ouest, suite 145, Montréal, QC H4R 1B7
+- Téléphone / Phone: 514 834-3056
+- Heures / Hours: lundi au vendredi, 9 h à 17 h / Monday to Friday, 9 a.m. to 5 p.m.
+- Région servie / Area served: Montréal et plus d'une vingtaine de villes du Québec
+
+## Pages principales (français)
+- [Accueil](https://hautetechorientale.com/)
+- [Systèmes de point de vente](https://hautetechorientale.com/systeme_de_pdv.html): systèmes tout-en-un HANASIS et TYSSO, kiosques
+- [Logiciel EZPos](https://hautetechorientale.com/logiciels.html): logiciel de caisse certifié MEV-Web pour restaurants et commerces
+- [Accessoires](https://hautetechorientale.com/accessoires.html): imprimantes de reçus, tiroirs-caisses, lecteurs de codes-barres, balances
+- [Contact](https://hautetechorientale.com/contact.html)
+
+## Blogue (français)
+- [MEV-Web : ce que les restaurateurs du Québec doivent savoir](https://hautetechorientale.com/blog/mev-web-restaurants.html): Le MEV-Web remplace l'ancien module d'enregistrement des ventes dans les restaurants et les bars du Québec. Voici ce qui change et comment le logiciel EZPos, certifié par Revenu Québec, vous y conforme.
+- [Comment choisir un système de point de vente pour un restaurant](https://hautetechorientale.com/blog/systeme-pdv-restaurant.html): Conformité MEV-Web, commande par tablette, menu par code QR, addition séparée, niveaux d'autorisation : les critères à vérifier avant de choisir la caisse de votre restaurant au Québec.
+- [Logiciel de caisse pour épicerie, dépanneur et commerce de détail](https://hautetechorientale.com/blog/logiciel-caisse-epicerie-depanneur.html): Inventaire par codes-barres, suivi des ventes à distance, synchronisation entre plusieurs magasins, vente au poids et cartes de fidélité : ce que le logiciel EZPos apporte aux commerces de détail du Québec.
+- [Quels accessoires faut-il avec une caisse enregistreuse?](https://hautetechorientale.com/blog/accessoires-caisse-enregistreuse.html): Imprimante thermique de reçus, tiroir-caisse, lecteur de codes-barres, balance : à quoi sert chaque accessoire de point de vente et lesquels choisir selon votre commerce.
+- [Questions fréquentes sur nos systèmes de point de vente](https://hautetechorientale.com/blog/questions-frequentes.html): Réponses courtes aux questions les plus fréquentes sur Haute Tech Orientale : MEV-Web, installation, formation, terminaux de paiement, types de commerces, heures d'ouverture et régions servies.
+
+## Main pages (English)
+- [Home](https://hautetechorientale.com/en_HauteTechOrientale/index_en.html)
+- [Point-of-sale systems](https://hautetechorientale.com/en_HauteTechOrientale/systeme_de_pdv_en.html)
+- [EZPos software](https://hautetechorientale.com/en_HauteTechOrientale/logiciels_en.html)
+- [Accessories](https://hautetechorientale.com/en_HauteTechOrientale/accessoires_en.html)
+- [Contact](https://hautetechorientale.com/en_HauteTechOrientale/contact_en.html)
+
+## Blog (English)
+- [Web-SRM: What Quebec Restaurant Owners Need to Know](https://hautetechorientale.com/en_HauteTechOrientale/blog/web-srm-restaurants.html): The Web-SRM replaces the former sales recording module in Quebec restaurants and bars. Here is what changes and how EZPos, certified by Revenu Québec, keeps you compliant.
+- [How to Choose a Point-of-Sale System for a Restaurant](https://hautetechorientale.com/en_HauteTechOrientale/blog/restaurant-pos-system.html): Web-SRM compliance, tablet ordering, QR code menus, split bills, permission levels: what to check before choosing a POS system for your restaurant in Quebec.
+- [POS Software for Grocery Stores, Convenience Stores and Retail](https://hautetechorientale.com/en_HauteTechOrientale/blog/pos-software-grocery-convenience-store.html): Barcode inventory, remote sales tracking, multi-store synchronization, selling by weight and loyalty cards: what EZPos software brings to retail businesses in Quebec.
+- [Which Accessories Do You Need with a Cash Register?](https://hautetechorientale.com/en_HauteTechOrientale/blog/cash-register-accessories-guide.html): Thermal receipt printer, cash drawer, barcode scanner, scale: what each point-of-sale accessory does and which ones to choose for your business.
+- [Frequently Asked Questions About Our Point-of-Sale Systems](https://hautetechorientale.com/en_HauteTechOrientale/blog/faq.html): Short answers to the most common questions about Haute Tech Orientale: Web-SRM, installation, training, payment terminals, business types, opening hours and areas served.
