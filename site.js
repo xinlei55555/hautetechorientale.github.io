@@ -8,3 +8,14 @@
     btn.setAttribute('aria-expanded', open ? 'true' : 'false');
   });
 })();
+
+// Count taps on call buttons as GoatCounter events (no cookies, no personal data)
+document.addEventListener('click', function (e) {
+  var a = e.target.closest ? e.target.closest('a[href^="tel:"]') : null;
+  if (!a || !window.goatcounter || !window.goatcounter.count) return;
+  window.goatcounter.count({
+    path: 'appel ' + location.pathname,
+    title: 'Appel',
+    event: true
+  });
+});
