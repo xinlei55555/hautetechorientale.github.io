@@ -257,3 +257,6 @@ section[id]{ scroll-margin-top: 92px; }
   .btn.call-mobile, .menu-btn{ padding: 8px 12px; font-size: 14px; }
   .top-in{ gap: 8px; }
 }
+
+.shot-img.shot-name{ display: grid; place-items: center; text-align: center; background: var(--grad); }
+.shot-name span{ font: 500 clamp(20px, 2.2vw, 26px)/1.25 var(--display); color: var(--brand); }
