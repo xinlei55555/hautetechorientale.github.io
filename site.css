@@ -48,10 +48,10 @@ ul{ margin: 0; padding: 0; list-style: none; }
 .nav .lang{ color: var(--muted); margin-left: 6px; }
 .nav .btn-call{ margin-left: 6px; background: var(--purple); color: #fff; font-weight: 500; }
 .nav .btn-call:hover{ background: #933c50; }
-.call-mobile{ display: none; }
+.btn.call-mobile{ display: none; }
 .menu-btn{ display: none; margin-left: auto; font: 500 15px var(--body); padding: 9px 16px; border-radius: 999px; border: 1px solid var(--line); background: #fff; color: var(--ink); cursor: pointer; }
 @media (max-width: 1020px){
-  .call-mobile{ display: inline-block; margin-left: auto; padding: 9px 16px; }
+  .btn.call-mobile{ display: inline-block; margin-left: auto; padding: 9px 16px; }
   .menu-btn{ display: block; margin-left: 0; }
   .top-in{ gap: 10px; }
   .brand img{ width: 170px; }
@@ -216,3 +216,9 @@ ul{ margin: 0; padding: 0; list-style: none; }
 
 .band-call{ display: flex; flex-direction: column; align-items: center; gap: 10px; }
 .band .band-hours{ margin: 0; font-size: 14px; color: #3b4068; text-align: center; max-width: none; }
+
+/* Google reviews link */
+.reviews{ display: inline-flex; align-items: center; gap: 8px; margin-top: 18px; font-size: 15.5px; font-weight: 500; color: var(--ink); text-decoration: none; }
+.reviews:hover{ text-decoration: underline; }
+.reviews .stars{ color: #e8a317; letter-spacing: 2px; font-size: 17px; }
+.band-call .reviews{ margin-top: 0; font-size: 14.5px; }
