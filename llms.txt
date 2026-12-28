@@ -25,6 +25,10 @@
 - [Logiciel de caisse pour épicerie, dépanneur et commerce de détail](https://hautetechorientale.com/blog/logiciel-caisse-epicerie-depanneur.html): Inventaire par codes-barres, suivi des ventes à distance, synchronisation entre plusieurs magasins, vente au poids et cartes de fidélité : ce que le logiciel EZPos apporte aux commerces de détail du Québec.
 - [Quels accessoires faut-il avec une caisse enregistreuse?](https://hautetechorientale.com/blog/accessoires-caisse-enregistreuse.html): Imprimante thermique de reçus, tiroir-caisse, lecteur de codes-barres, balance : à quoi sert chaque accessoire de point de vente et lesquels choisir selon votre commerce.
 - [Questions fréquentes sur nos systèmes de point de vente](https://hautetechorientale.com/blog/questions-frequentes.html): Réponses courtes aux questions les plus fréquentes sur Haute Tech Orientale : MEV-Web, installation, formation, terminaux de paiement, types de commerces, heures d'ouverture et régions servies.
+- [Comment passer de l'ancien MEV au MEV-Web : les étapes](https://hautetechorientale.com/blog/passer-du-mev-au-mev-web.html): Le point essentiel : votre logiciel de caisse doit être certifié par Revenu Québec. Voici les étapes pour passer de l'ancien MEV au MEV-Web avec EZPos.
+- [Combien coûte un système de point de vente au Québec?](https://hautetechorientale.com/blog/combien-coute-systeme-point-de-vente.html): Le prix d'un système de point de vente dépend de quelques choix précis. Voici ce qui fait varier la facture, ce qui est inclus chez nous, et comment obtenir un prix exact en un appel.
+- [Quel système de caisse choisir pour un bar au Québec?](https://hautetechorientale.com/blog/systeme-caisse-bar.html): Conformité MEV-Web, additions séparées, niveaux d'autorisation pour le personnel et terminaux de paiement : ce qu'un bar doit vérifier avant de choisir sa caisse.
+- [Quel système de caisse choisir pour un café ou une crèmerie?](https://hautetechorientale.com/blog/systeme-caisse-cafe-cremerie.html): Vente au poids avec balance, extras et ingrédients supplémentaires, cartes de fidélité : ce qu'un café, une crèmerie ou un comptoir de yogourt glacé doit chercher dans une caisse.
 
 ## Main pages (English)
 - [Home](https://hautetechorientale.com/en_HauteTechOrientale/index_en.html)
@@ -39,3 +43,14 @@
 - [POS Software for Grocery Stores, Convenience Stores and Retail](https://hautetechorientale.com/en_HauteTechOrientale/blog/pos-software-grocery-convenience-store.html): Barcode inventory, remote sales tracking, multi-store synchronization, selling by weight and loyalty cards: what EZPos software brings to retail businesses in Quebec.
 - [Which Accessories Do You Need with a Cash Register?](https://hautetechorientale.com/en_HauteTechOrientale/blog/cash-register-accessories-guide.html): Thermal receipt printer, cash drawer, barcode scanner, scale: what each point-of-sale accessory does and which ones to choose for your business.
 - [Frequently Asked Questions About Our Point-of-Sale Systems](https://hautetechorientale.com/en_HauteTechOrientale/blog/faq.html): Short answers to the most common questions about Haute Tech Orientale: Web-SRM, installation, training, payment terminals, business types, opening hours and areas served.
+- [How to Switch from the Old SRM to the Web-SRM: The Steps](https://hautetechorientale.com/en_HauteTechOrientale/blog/switch-from-srm-to-web-srm.html): The key point: your point-of-sale software must be certified by Revenu Québec. Here are the steps to move from the old SRM to the Web-SRM with EZPos.
+- [How Much Does a Point-of-Sale System Cost in Quebec?](https://hautetechorientale.com/en_HauteTechOrientale/blog/how-much-does-a-pos-system-cost.html): The price of a point-of-sale system depends on a few specific choices. Here is what moves the bill, what is included with us, and how to get an exact price in one call.
+- [Which POS System for a Bar in Quebec?](https://hautetechorientale.com/en_HauteTechOrientale/blog/pos-system-for-bars.html): Web-SRM compliance, split bills, staff permission levels and payment terminals: what a bar should check before choosing its POS system.
+- [Which POS System for a Café or Ice Cream Shop?](https://hautetechorientale.com/en_HauteTechOrientale/blog/pos-system-for-cafes-ice-cream-shops.html): Selling by weight with a scale, extras and added ingredients, loyalty cards: what a café, ice cream shop or frozen yogurt counter should look for in a POS system.
+
+## 中文页面 (Simplified Chinese)
+- [蒙特利尔收银机与POS收银系统](https://hautetechorientale.com/zh/)
+- [一体式POS收银系统和自助点餐机](https://hautetechorientale.com/zh/systeme_de_pdv.html)
+- [EZPos 收银软件，通过 MEV-Web 认证](https://hautetechorientale.com/zh/logiciels.html)
+- [收银配件：小票打印机、钱箱、扫描器、电子秤](https://hautetechorientale.com/zh/accessoires.html)
+- [联系我们：514 834-3056，蒙特利尔](https://hautetechorientale.com/zh/contact.html)
