@@ -1,4 +1,4 @@
-/* Haute Tech Orientale. Layout: white page, generous spacing, deep-blue-to-white
+/* Haute Tech Orientale. Layout: white page, generous spacing, white-to-deep-blue
    gradient panels with large radii, pill buttons, thin dividers, quiet medium-weight type. */
 :root{
   --ink: #141a45;
@@ -14,8 +14,7 @@
   --display: "Fraunces", Georgia, "Times New Roman", serif;
   --body: "Inter", "Helvetica Neue", Helvetica, Arial, sans-serif;
   --grad: linear-gradient(180deg, #ffffff 0%, #e6edfd 50%, #b9caf5 100%);
-  --grad-deep: linear-gradient(180deg, #0e2378 0%, #1b3594 42%, #6f8bd9 68%, #ffffff 100%);
-  --grad-side: linear-gradient(90deg, #0e2378 0%, #23409f 50%, #e4ebfc 100%);
+  --grad-deep: linear-gradient(180deg, #ffffff 0%, #eaf0fd 40%, #9db2ea 74%, #2f4db3 100%);
   color-scheme: light;
 }
 *{ box-sizing: border-box; }
@@ -73,15 +72,9 @@ ul{ margin: 0; padding: 0; list-style: none; }
 
 /* Hero */
 .hero{ padding: 8px 0 clamp(36px, 5vw, 64px); }
-.hero-panel{ background: var(--grad-deep); color: #fff; border: 1px solid var(--line); border-radius: 28px; padding: clamp(40px, 6vw, 80px) clamp(20px, 5vw, 64px) 0; text-align: center; display: flex; flex-direction: column; align-items: center; overflow: hidden; }
+.hero-panel{ background: var(--grad-deep); border: 1px solid var(--line); border-radius: 28px; padding: clamp(40px, 6vw, 80px) clamp(20px, 5vw, 64px) 0; text-align: center; display: flex; flex-direction: column; align-items: center; overflow: hidden; }
 .hero-panel h1{ font-family: var(--display); font-weight: 500; font-size: clamp(36px, 5.6vw, 68px); letter-spacing: -0.03em; max-width: 15em; margin-top: 16px; }
 .hero-panel .actions{ justify-content: center; }
-.hero-panel .eyebrow{ color: #c9d5fb; }
-.hero-panel .lead{ color: #e3e9fd; }
-.hero-panel .btn-dark{ background: var(--lilac); color: var(--ink); }
-.hero-panel .btn-dark:hover{ background: #d6ccff; }
-.hero-panel .btn-ghost{ background: transparent; border-color: #ffffff70; color: #fff; }
-.hero-panel .btn-ghost:hover{ background: #ffffff1f; border-color: #fff; }
 .hero-img{ width: min(430px, 78%); margin-top: clamp(28px, 4vw, 44px); margin-bottom: -6px; display: block; }
 .lead{ margin-top: 20px; font-size: clamp(17px, 1.5vw, 19px); line-height: 1.55; color: #3b4068; max-width: 36em; }
 .facts{ display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0 32px; margin-top: clamp(32px, 4vw, 52px); }
@@ -165,12 +158,8 @@ ul{ margin: 0; padding: 0; list-style: none; }
 .panel-dark .eyebrow{ color: var(--lilac); }
 .panel-dark p{ color: #d3d8f5; }
 .band{ padding: 0 0 clamp(44px, 6vw, 84px); }
-.band-in{ background: var(--grad-side); color: #fff; border-radius: 28px; padding: clamp(28px, 5vw, 60px); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 24px; }
-.band p{ margin-top: 10px; color: #e3e9fd; max-width: 34em; }
-@media (max-width: 760px){
-  .band-in{ background: linear-gradient(180deg, #0e2378 0%, #23409f 55%, #e4ebfc 100%); padding-bottom: 28px; }
-  .band-in .btn{ margin-top: 18px; }
-}
+.band-in{ background: var(--grad); border: 1px solid var(--line); border-radius: 28px; padding: clamp(28px, 5vw, 60px); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 24px; }
+.band p{ margin-top: 10px; color: #3b4068; max-width: 34em; }
 .sec-alt + .band{ padding-top: clamp(44px, 6vw, 84px); }
 
 /* Contact */
