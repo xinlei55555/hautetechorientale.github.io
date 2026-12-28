@@ -49,6 +49,15 @@
 - [Which POS System for a Café or Ice Cream Shop?](https://hautetechorientale.com/en_HauteTechOrientale/blog/pos-system-for-cafes-ice-cream-shops.html): Selling by weight with a scale, extras and added ingredients, loyalty cards: what a café, ice cream shop or frozen yogurt counter should look for in a POS system.
 
 ## 中文页面 (Simplified Chinese)
+- [MEV-Web：魁北克餐厅老板需要知道的事](https://hautetechorientale.com/zh/blog/web-srm-restaurants.html)
+- [餐厅怎样选择POS收银系统](https://hautetechorientale.com/zh/blog/restaurant-pos-system.html)
+- [超市、便利店和零售店的收银软件](https://hautetechorientale.com/zh/blog/pos-software-grocery-convenience-store.html)
+- [收银机需要配哪些配件？](https://hautetechorientale.com/zh/blog/cash-register-accessories-guide.html)
+- [关于我们POS收银系统的常见问题](https://hautetechorientale.com/zh/blog/faq.html)
+- [怎样从旧的 MEV 换到 MEV-Web：具体步骤](https://hautetechorientale.com/zh/blog/switch-from-srm-to-web-srm.html)
+- [在魁北克，一套POS收银系统要多少钱？](https://hautetechorientale.com/zh/blog/how-much-does-a-pos-system-cost.html)
+- [魁北克的酒吧该选什么收银系统？](https://hautetechorientale.com/zh/blog/pos-system-for-bars.html)
+- [咖啡馆和冰淇淋店该选什么收银系统？](https://hautetechorientale.com/zh/blog/pos-system-for-cafes-ice-cream-shops.html)
 - [蒙特利尔收银机与POS收银系统](https://hautetechorientale.com/zh/)
 - [一体式POS收银系统和自助点餐机](https://hautetechorientale.com/zh/systeme_de_pdv.html)
 - [EZPos 收银软件，通过 MEV-Web 认证](https://hautetechorientale.com/zh/logiciels.html)
