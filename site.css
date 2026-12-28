@@ -202,3 +202,9 @@ ul{ margin: 0; padding: 0; list-style: none; }
 .foot-links{ display: grid; gap: 7px; }
 .copy{ margin-top: 48px; padding: 22px 0 110px; border-top: 1px solid #141a451a; font-size: 14px; color: #2c3263; }
 @media (max-width: 760px){ .foot-in{ grid-template-columns: 1fr; } }
+
+.cities-h{ margin-top: 20px; font-weight: 500; color: var(--ink) !important; }
+.split .chips{ margin-top: 12px; }
+.split .chips + .btn{ margin-top: 24px; }
+.sec-lead a{ color: var(--ink); font-weight: 500; white-space: nowrap; }
+.sec h2 + .sec-lead{ margin-top: 14px; }
