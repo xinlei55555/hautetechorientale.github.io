@@ -7,6 +7,11 @@
     var open = nav.classList.toggle('open');
     btn.setAttribute('aria-expanded', open ? 'true' : 'false');
   });
+  function close() { nav.classList.remove('open'); btn.setAttribute('aria-expanded', 'false'); }
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') close(); });
+  document.addEventListener('click', function (e) {
+    if (nav.classList.contains('open') && !nav.contains(e.target) && e.target !== btn) close();
+  });
 })();
 
 // Count taps on call buttons as GoatCounter events (no cookies, no personal data)
